@@ -1,0 +1,12 @@
+width -0.27533774301528010705
+power 0.36742845919625261706
+edge -1.3807074973362637652
+4096 4 subtraction=0.4148915 spectral=0.2564151
+4096 16 subtraction=0.4724208 spectral=0.2260698
+4096 64 subtraction=0.4924618 spectral=0.2160868
+32768 4 subtraction=0.4148052 spectral=0.2557309
+32768 16 subtraction=0.4723852 spectral=0.2254294
+32768 64 subtraction=0.4924512 spectral=0.2154594
+Five convolutions and 505 envelope checks passed
+60060 lifted pairs on 100 perturbed blocks and 100 grid variance tests
+Rejected a repeated site, two integer jumps and a slowly rotating block
